@@ -1,0 +1,8 @@
+{
+    "default_search": "deck:current",
+    "note_type": "",
+    "field": "All fields (combined)",
+    "metric": "words",
+    "min_count": 30,
+    "sync_browser": true
+}
