@@ -24,3 +24,8 @@ See [config.md](config.md).
 
 ## License
 MIT
+
+## Other Anki tools by me
+
+- [Card Pulse](https://github.com/jcrvzz/anki-card-pulse): an add-on that shows when you last saw a card and the interval it got, on the answer side.
+- [Progressive Cloze](https://github.com/jcrvzz/anki-progressive-cloze): a cloze note type that reveals hints one letter at a time.
