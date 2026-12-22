@@ -15,7 +15,8 @@ Find notes that are too long, by **word** or **character** count, then shorten t
 Open it from **Tools → Card Length Inspector…**, or from the Browser via **Notes → Card Length Inspector…**. When opened from the Browser, it uses the Browser's current search.
 
 ## Install
-Copy this folder into your Anki add-ons folder, which you can find with Tools → Add-ons → View Files. Then restart Anki.
+- **AnkiWeb:** Tools → Add-ons → Get Add-ons → paste code `1702323818` ([add-on page](https://ankiweb.net/shared/info/1702323818))
+- **Manual:** copy this folder into your Anki add-ons folder, which you can find with Tools → Add-ons → View Files. Then restart Anki.
 
 Tested on Anki 25.9.
 
